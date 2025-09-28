@@ -1,0 +1,83 @@
+form
+{
+    text-align: center;
+    margin-top: 60px;
+    
+}
+body
+{
+    background-color: rgba(187, 200, 222, 0.89);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.title
+{
+    text-align: center;
+    margin-top: 150px;
+    color: rgb(185, 43, 43);
+
+}
+label,input
+{
+    font-size:15px;
+    font-weight: 700;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    
+}
+.into
+{
+  width: 230px;
+  border: 2px solid black;
+  padding: 10px;
+
+}
+.Forgett
+{ 
+    margin-left: 80px; 
+}
+.agreey
+{
+    border-radius: 30px;
+    border: 1px solid black;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-decoration: none;
+    background-color:rgba(95, 158, 160, 0.696) ;
+}
+.A{
+    text-decoration: none;
+    color: black;
+}
+.agreey:hover
+{
+    
+    border: solid 2px;
+    background-color: rgba(97, 3, 3, 0.688);
+    padding: 2px 4px 2px 4px;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 300%)
+}
+#Back
+{
+    text-align: center;
+    border-radius: 30px; 
+    background-color: rgba(95, 158, 160, 0.696);
+    margin-left:110px;
+    margin-top: 30px;
+    width: 80px;
+}
+.baka
+{
+    width: 30px;
+    text-decoration: none;
+}
+fieldset
+{
+    width: 300px;
+    flex-direction: column;
+}
+img{
+    padding-right:10px ;
+    width: 15px;
+}
+

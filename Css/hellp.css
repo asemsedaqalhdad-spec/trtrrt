@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    
+}
+body
+{
+    background-color: rgba(193, 187, 178, 0.893);
+    display: grid;
+    grid-template-columns:repeat(2,80px);
+    grid-template-rows:80px 800px 200px;
+    grid-template-areas: "head na na na"
+    "sec sec sec sec"
+    "foot foot foot foot";
+    
+}
+header
+{
+     
+    grid-area: head;
+    background-color: rgba(9, 87, 140, 0.773);
+    
+    
+}
+nav
+{
+    padding-top: 20px;
+    text-align: right;
+    grid-area: na;
+    background-color:rgba(9, 87, 140, 0.773);
+    
+
+}
+section
+{
+    grid-area: sec;
+    margin-bottom:auto;
+}
+footer
+{
+   margin-top: 20px; 
+    grid-area: foot;
+    background-color: rgba(9, 87, 140, 0.773);
+    
+
+}
+a
+{
+    padding: 10px 10px 10px 10px ;
+    font-size: 10px;
+    font-weight: 600;
+    color: rgb(16, 16, 16);
+    text-decoration: none;
+    border:solid 5px rgba(255, 248, 220, 0);
+    border-radius: 30px;
+    
+}
+.mov:hover
+{
+    border:solid 5px rgb(180, 180, 207);
+    border-radius: 30px;
+    background-color:rgb(180, 180, 207);
+    padding: 10px 10px 10px 10px ;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 300%)
+
+}
+.logo
+{
+    padding: 20px;
+    color: rgb(9, 9, 9);
+}
+img
+{
+    width: 40px;
+}
+.locacion
+{
+    text-align:center;
+    padding: 15px;
+    padding-top: 50px;
+    font-weight: 900;
+
+    
+}
+.loca
+{
+    margin-bottom: 30px;
+}
+img
+{
+    width: 40px;
+}
+h1
+{
+    color: rgb(9, 88, 140);
+    margin-top: 200px;
+    text-align: center;
+    background-color: rgba(240, 255, 255, 0.726);
+    border-radius: 40px;
+    padding: 20px;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 300%)
+
+}
+form
+{
+    text-align: center;
+    margin-top: 80px;
+    
+   
+}
+label
+{
+    font-weight: 800;
+}
+button
+{
+    border-radius: 10px;
+}
+button:hover
+{
+    background-color: rgba(42, 114, 165, 0.653);
+    box-shadow: 0 5px 25px rgba(1 1 1 / 300%);
+    border-radius: 20px;
+    padding: 5px;
+    
+}
